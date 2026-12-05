@@ -36,6 +36,7 @@ Contributions welcome — see [Contributing](#contributing).
 
 ## JSON & Data
 
+- [CSV Record Physical Line Locator](https://kit.chcbz.net/tools/csv-record-physical-line-locator/) 🔒 — Map CSV records to source line ranges, including quoted multiline fields.
 - [JSONLint](https://jsonlint.com) — Validate and reformat JSON.
 - [JSON Crack](https://jsoncrack.com) 🔒 — Visualize JSON/CSV as interactive graphs.
 - [jq Play](https://jqplay.org) 🔒 — Online playground for the `jq` JSON processor.

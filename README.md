@@ -66,6 +66,7 @@ Contributions welcome — see [Contributing](#contributing).
 - [remove.bg](https://www.remove.bg) — One-click background removal.
 - [ImageOptim](https://imageoptim.com) — Image optimizer (web + desktop).
 - [iLoveIMG](https://www.iloveimg.com) — Resize, crop, convert, compress images.
+- [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) — Convert an image into a Minecraft block blueprint with material counts and a PNG reference.
 - [Olutil Image Tools](https://image.olutil.com/) 🔒 — Free browser-native image utilities: resize, compress, convert (HEIC/SVG/BMP/GIF), crop, background removal and editing. All processing is local; files are never uploaded.
 
 ## Time & Date
